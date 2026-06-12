@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="TicTacToe_M_E_YURT.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="15"
+            HorizontalOptions="Center"
+            VerticalOptions="Start">
+
+            <!-- Okul Başlığı ve Logo -->
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+
+                <Label Text="Iğdır Teknik Bilimler MYO"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center" />
+
+                <Label Text="Mobil Programlama Final Ödevi (TicTacToe Oyunu)"
+                       FontSize="16"
+                       HorizontalOptions="Center" />
+
+                <Image Source="myo_logo.png"
+                       HeightRequest="100"
+                       WidthRequest="100"
+                       HorizontalOptions="Center" />
+
+            </VerticalStackLayout>
+
+
+            <!-- Danışman ve Hazırlayan (üstte olacak) -->
+            <Frame Padding="10"
+                   CornerRadius="12"
+                   BorderColor="#3CB371"
+                   BackgroundColor="#E8F5E9"
+                   HasShadow="True"
+                   Margin="0,20,0,10">
+
+                <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+
+                    <Label Text="Danışman: Dr. Öğr. Üyesi Alper GÜLBE"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#2E7D32"
+                           HorizontalOptions="Center" />
+
+                    <Label Text="Hazırlayan: Mehmet Emin YURT"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#2E7D32"
+                           HorizontalOptions="Center" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <!-- Sıra göstergesi (çerçevenin ALTINDA olacak) -->
+            <Label
+                x:Name="TurnLabel"
+                Text="Sıra: X"
+                FontSize="24"
+                HorizontalOptions="Center"
+                Margin="0,10,0,10" />
+
+
+            <!-- 3x3 Oyun Alanı -->
+            <Grid
+                x:Name="GameGrid"
+                RowDefinitions="Auto,Auto,Auto"
+                ColumnDefinitions="Auto,Auto,Auto"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                Margin="0,0,0,20">
+
+                <Button x:Name="Btn0" StyleId="0" Grid.Row="0" Grid.Column="0"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn1" StyleId="1" Grid.Row="0" Grid.Column="1"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn2" StyleId="2" Grid.Row="0" Grid.Column="2"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn3" StyleId="3" Grid.Row="1" Grid.Column="0"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn4" StyleId="4" Grid.Row="1" Grid.Column="1"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn5" StyleId="5" Grid.Row="1" Grid.Column="2"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn6" StyleId="6" Grid.Row="2" Grid.Column="0"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn7" StyleId="7" Grid.Row="2" Grid.Column="1"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+                <Button x:Name="Btn8" StyleId="8" Grid.Row="2" Grid.Column="2"
+                        FontSize="32" CornerRadius="15" BorderColor="Black" BorderWidth="2"
+                        BackgroundColor="#3CB371" Clicked="OnCellClicked"/>
+
+            </Grid>
+
+
+            <!-- Yeniden Başlat -->
+            <Button
+                x:Name="ResetButton"
+                Text="Yeniden Başlat"
+                IsEnabled="False"
+                CornerRadius="15"
+                BorderColor="Black"
+                BorderWidth="2"
+                BackgroundColor="#3CB371"
+                Clicked="OnResetClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
